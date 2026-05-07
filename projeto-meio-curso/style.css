@@ -1,0 +1,44 @@
+.banner {
+  background: url('https://media.triumphmotorcycles.co.uk/image/upload/f_auto/q_auto:eco/sitecoremedialibrary/media-library/images/motorcycles/adventure-touring/my22/2022%20tiger%201200/tiger%201200%20rally%20sub/my22-tiger-1200-subfamily-rally-timeline-3-1920x780.jpg') no-repeat center/cover;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  flex: 1 1 300px;
+  border-radius: 10px;
+}
+
+button {
+  background: var(--dourado);
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+article {
+    background-color: #ffd500;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    transition: transform 0.8s, box-shadow 0.3s;
+    flex: 1 280px;
+    max-width: 400px;
+}
